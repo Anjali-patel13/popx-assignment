@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  background: black;
+  color: white;
+  font-family: Arial;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Big number */
+.count {
+  font-size: 120px;
+  margin-bottom: 50px;
+}
+
+/* Buttons container */
+.buttons {
+  display: flex;
+  gap: 50px;
+}
+
+/* Buttons style */
+button {
+  width: 80px;
+  height: 80px;
+  font-size: 40px;
+  border-radius: 50%;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+/* Hover effect */
+button:hover {
+  background: white;
+  color: black;
+}

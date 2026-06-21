@@ -1,0 +1,57 @@
+.register-container {
+  width: 375px;
+  margin: auto;
+  min-height: 100vh;
+  background: #f7f8f9;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.register-container h1 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.register-container input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.radio-group {
+  margin-top: 15px;
+}
+
+
+.input-label{
+  display: block;
+  color: #6c25ff;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+.input-label span{
+  color: red;
+}
+
+.radio-group label {
+  margin-right: 20px;
+}
+
+.register-container button {
+  width: 100%;
+  padding: 14px;
+  background: #6c25ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin-top: 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
